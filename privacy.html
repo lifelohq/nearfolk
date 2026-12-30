@@ -4,8 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — Nearfolk</title>
-  <meta name="description" content="Nearfolk privacy policy. All your data stays on your device." />
+  <meta name="description" content="Nearfolk privacy policy. Your data stays on your device, and in your phone's own backup if you use one." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%89%EF%B8%8F%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <style>
     :root {
       --bg: #fdf5f7;
@@ -70,13 +71,16 @@
     </header>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: May 18, 2026</p>
+    <p class="updated">Last updated: December 29, 2026</p>
 
     <div class="summary">
       <p>
         <strong>Short version:</strong> Nearfolk stores everything you enter
-        — contacts, notes, settings, photos you attach — only on your device.
-        Nothing is sent to us or anyone else. There are no accounts, no
+        — contacts, phone numbers, notes, settings, photos you attach — on your
+        device, and in your phone's own backup if you use one. Nothing is sent
+        to us. Otherwise, your data only leaves your phone when you choose:
+        when you tap 💬 to start a conversation in the messaging app you
+        picked, or when you export a copy. There are no accounts, no
         analytics, and no third-party trackers.
       </p>
     </div>
@@ -84,9 +88,22 @@
     <h2>What Nearfolk stores</h2>
     <p>
       When you add a person to Nearfolk, the app saves their name, relationship,
-      birthday, notes, the photo you optionally attach, and how often you'd like
-      to be reminded to catch up. All of this is written to local storage on your
-      device using Apple's standard app-storage APIs.
+      birthday, phone number (optional), notes, the photo you optionally attach,
+      how often you'd like to be reminded to catch up, when you last did, and
+      which messaging app to use for them. It also saves your settings, such as
+      which holidays to show, any dates you add yourself, and your default
+      messaging app. All of this is written to local
+      storage on your device using the phone's standard app-storage APIs.
+    </p>
+
+    <h2>Phone backups</h2>
+    <p>
+      If you back up your phone, what you've saved in Nearfolk, including
+      photos, can be part of that backup, so it can come with you to a new
+      phone. The backup goes wherever you've set your phone to keep it, such as
+      your own Apple or Google account, or your computer. We never see it, and
+      Apple's or Google's own privacy policy applies to backups they store. You
+      can turn backups off in your phone's settings.
     </p>
 
     <h2>Permissions Nearfolk asks for</h2>
@@ -95,7 +112,8 @@
         <strong>Contacts</strong> — only if you tap "Import from Contacts."
         Nearfolk reads your address book so you can pick people to add.
         The full address book is never copied or transmitted; only the
-        contacts you explicitly select are saved into the app.
+        contacts you explicitly select are saved into the app, with their
+        name, birthday, photo and phone number.
       </li>
       <li>
         <strong>Photos / Camera</strong> — only if you attach a picture to a
@@ -103,26 +121,44 @@
         device. It is not uploaded.
       </li>
       <li>
-        <strong>Notifications</strong> — only if you turn on push reminders.
-        Reminders are scheduled locally on your device using iOS's built-in
-        notification system. No reminder content is sent to any server.
+        <strong>Notifications</strong> — only if you choose to turn on reminders.
+        Reminders are scheduled locally on your device using the phone's
+        built-in notification system. No reminder content is sent to any server.
       </li>
     </ul>
+
+    <h2>Messaging apps</h2>
+    <p>
+      When you tap 💬 for someone, Nearfolk opens a conversation
+      with their phone number in the app you picked: Messages, WhatsApp,
+      Telegram, Signal or Viber. Nearfolk only hands the number to that app,
+      the same way tapping a link would; it does not send or read any messages.
+      Once the conversation opens, that app's own privacy policy applies. If
+      the app isn't installed, the link for WhatsApp, Telegram or Signal may
+      open in your browser instead, which sends the phone number to that
+      service's website. Nothing happens unless you tap 💬.
+    </p>
 
     <h2>What Nearfolk does not do</h2>
     <ul>
       <li>No account creation, no sign-in, no email collection.</li>
       <li>No analytics, telemetry, crash reporting, or advertising SDKs.</li>
-      <li>No selling, sharing, or transmitting your data to third parties.</li>
+      <li>No selling your data, and no sending it to third parties on our own. It only goes where you send it, as described above.</li>
       <li>No tracking across apps or websites.</li>
     </ul>
 
     <h2>Exporting and deleting your data</h2>
     <p>
-      You can export everything Nearfolk stores at any time from
-      Settings → Export my data. The export is a JSON file containing your
-      contacts, settings, and theme. To delete everything, uninstall the app —
-      iOS removes all local app storage with it.
+      You can export a copy at any time from Settings → Export my data. It's a
+      JSON file with the people you've added (including their phone numbers,
+      birthdays and notes), your holidays, how far ahead you're reminded, and
+      your theme. Photos and a few smaller settings aren't included. You choose
+      where the file goes. It isn't locked, so keep it somewhere safe.
+    </p>
+    <p>
+      To delete everything on your phone, uninstall the app — your phone removes
+      all local app storage with it. If you back up your phone, a copy may stay
+      in your backups until they're replaced or you delete them.
     </p>
 
     <h2>Children</h2>
